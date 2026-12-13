@@ -1,0 +1,25 @@
+# Ambiente e segredos
+.env
+.env.*
+!.env.example
+
+# Dados e saidas geradas
+*.parquet
+*.xlsx
+*.csv
+outputs/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+
+# IDEs e sistema
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
